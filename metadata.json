@@ -1,0 +1,6 @@
+{
+  "name": "كنوز المعرفة",
+  "description": "منصة تعليمية تجريبية هادئة لتحسين جودة القراءة لدى الطالبات",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #EFEAF7;
+    --bg-surface: #F5F1FA;
+    --bg-surface-alt: #E5DDF2;
+    --border-hairline: #D4C8E8;
+    --text-primary: #261C3D;
+    --text-secondary: #4D406B;
+    --text-muted: #6C5E8A;
+    --accent-plum: #654597;
+    --accent-plum-hover: #533680;
+    --accent-sage: #436B5D;
+    --accent-sage-soft: #DCE9E2;
+    --accent-rose: #9B3B58;
+    --accent-rose-soft: #F1DCE3;
+  }
+
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Readex Pro', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    margin: 0;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-editorial {
+  font-family: 'Amiri', Georgia, serif;
+}
+
+.font-ui {
+  font-family: 'Readex Pro', system-ui, -apple-system, sans-serif;
+}
+
+.font-timer {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes gentle-flutter {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(2deg);
+  }
+}
+
+.butterfly-float {
+  animation: gentle-flutter 7s ease-in-out infinite;
+}
+
+.butterfly-float-delayed {
+  animation: gentle-flutter 9s ease-in-out 2s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .butterfly-float,
+  .butterfly-float-delayed {
+    animation: none;
+  }
+}
